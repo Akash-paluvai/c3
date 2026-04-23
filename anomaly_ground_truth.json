@@ -1,0 +1,62 @@
+[
+  {
+    "subsystem": "XBS",
+    "anomaly_type": "relay_stuck",
+    "parameter": "XPA-M_RLY-3_STS",
+    "start_time": "2026-03-29T12:01:40",
+    "end_time": "2026-03-29T12:11:40",
+    "start_sec": 285670,
+    "end_sec": 286270,
+    "magnitude": null,
+    "description": "Main SSPA relay-3 stuck in SEL after DESEL command",
+    "expected_detection": "RULE_ENGINE"
+  },
+  {
+    "subsystem": "XBS",
+    "anomaly_type": "temp_spike",
+    "parameter": "XPA_SSPA_M_TS017_TMP",
+    "start_time": "2026-03-31T03:42:20",
+    "end_time": "2026-03-31T03:45:20",
+    "start_sec": 428510,
+    "end_sec": 428690,
+    "magnitude": 15.0,
+    "description": "Main SSPA temperature spike (possible overcurrent)",
+    "expected_detection": "RULE_ENGINE"
+  },
+  {
+    "subsystem": "XBS",
+    "anomaly_type": "gradual_drift",
+    "parameter": "XBS_M_TS013_TMP",
+    "start_time": "2026-04-01T06:09:20",
+    "end_time": "2026-04-01T11:09:20",
+    "start_sec": 523730,
+    "end_sec": 541730,
+    "magnitude": 12.0,
+    "description": "Main modulator temperature gradual drift (thermal path degradation)",
+    "expected_detection": "CDE"
+  },
+  {
+    "subsystem": "XBS",
+    "anomaly_type": "spontaneous_toggle",
+    "parameter": "PLD_TX-1_STS",
+    "start_time": "2026-04-02T08:36:30",
+    "end_time": "2026-04-02T08:36:40",
+    "start_sec": 618960,
+    "end_sec": 618970,
+    "magnitude": null,
+    "description": "Payload TX-1 spontaneous ON without command (SEU)",
+    "expected_detection": "RULE_ENGINE"
+  },
+  {
+    "subsystem": "XBS",
+    "anomaly_type": "dcdc_partial_failure",
+    "parameter": "XPA_SSPA_R_TS018_TMP",
+    "start_time": "2026-04-03T11:03:30",
+    "end_time": "2026-04-03T13:03:30",
+    "start_sec": 714180,
+    "end_sec": 721380,
+    "magnitude": -5.0,
+    "description": "Redundant SSPA temp lower than expected when ON (partial DC-DC failure)",
+    "expected_detection": "CDE"
+  }
+]

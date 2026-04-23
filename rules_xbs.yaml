@@ -1,0 +1,3247 @@
+subsystem: XBS
+full_name: X-Band Subsystem (Data Transmitter + SSPA)
+data_source_note: Parameters and command effects from REAL Oceansat-3A test scripts (xband-m-on.tst, xband-r-on.tst, xband-off.tst).
+  Temperature nominal values INFERRED.
+parameters:
+  XSW-02_SW_POS:
+    description: X-Band antenna switch position (POS-1=Main, POS-2=Redt)
+    unit: DISCRETE
+    nominal_value: 0
+    noise_floor: 0
+    data_source: REAL
+  XPA-M_RLY-1_STS:
+    description: Main SSPA relay-1 status
+    unit: DISCRETE
+    nominal_value: 0
+    noise_floor: 0
+    data_source: REAL
+  XPA-M_RLY-2_STS:
+    description: Main SSPA relay-2 status
+    unit: DISCRETE
+    nominal_value: 0
+    noise_floor: 0
+    data_source: REAL
+  XPA-M_RLY-3_STS:
+    description: Main SSPA relay-3 status
+    unit: DISCRETE
+    nominal_value: 0
+    noise_floor: 0
+    data_source: REAL
+  XPA-M_RLY-4_STS:
+    description: Main SSPA relay-4 status
+    unit: DISCRETE
+    nominal_value: 0
+    noise_floor: 0
+    data_source: REAL
+  XPA-R_RLY-1_STS:
+    description: Redundant SSPA relay-1 status
+    unit: DISCRETE
+    nominal_value: 0
+    noise_floor: 0
+    data_source: REAL
+  XPA-R_RLY-2_STS:
+    description: Redundant SSPA relay-2 status
+    unit: DISCRETE
+    nominal_value: 0
+    noise_floor: 0
+    data_source: REAL
+  XPA-R_RLY-3_STS:
+    description: Redundant SSPA relay-3 status
+    unit: DISCRETE
+    nominal_value: 0
+    noise_floor: 0
+    data_source: REAL
+  XPA-R_RLY-4_STS:
+    description: Redundant SSPA relay-4 status
+    unit: DISCRETE
+    nominal_value: 0
+    noise_floor: 0
+    data_source: REAL
+  XPA-M_DCDC-1_STS:
+    description: Main SSPA DC-DC converter 1 status
+    unit: DISCRETE
+    nominal_value: 0
+    noise_floor: 0
+    data_source: REAL
+  XPA-M_DCDC-2_STS:
+    description: Main SSPA DC-DC converter 2 status
+    unit: DISCRETE
+    nominal_value: 0
+    noise_floor: 0
+    data_source: REAL
+  XPA-M_DCDC-3_STS:
+    description: Main SSPA DC-DC converter 3 status
+    unit: DISCRETE
+    nominal_value: 0
+    noise_floor: 0
+    data_source: REAL
+  XPA-M_DCDC-4_STS:
+    description: Main SSPA DC-DC converter 4 status
+    unit: DISCRETE
+    nominal_value: 0
+    noise_floor: 0
+    data_source: REAL
+  XPA-R_DCDC-1_STS:
+    description: Redundant SSPA DC-DC converter 1 status
+    unit: DISCRETE
+    nominal_value: 0
+    noise_floor: 0
+    data_source: REAL
+  XPA-R_DCDC-2_STS:
+    description: Redundant SSPA DC-DC converter 2 status
+    unit: DISCRETE
+    nominal_value: 0
+    noise_floor: 0
+    data_source: REAL
+  XPA-R_DCDC-3_STS:
+    description: Redundant SSPA DC-DC converter 3 status
+    unit: DISCRETE
+    nominal_value: 0
+    noise_floor: 0
+    data_source: REAL
+  XPA-R_DCDC-4_STS:
+    description: Redundant SSPA DC-DC converter 4 status
+    unit: DISCRETE
+    nominal_value: 0
+    noise_floor: 0
+    data_source: REAL
+  XBS_M_PRESEL_STS:
+    description: Main data modulator preselection status
+    unit: DISCRETE
+    nominal_value: 0
+    noise_floor: 0
+    data_source: REAL
+  XBS_R_PRESEL_STS:
+    description: Redundant data modulator preselection status
+    unit: DISCRETE
+    nominal_value: 0
+    noise_floor: 0
+    data_source: REAL
+  PLD_TX-1_STS:
+    description: Payload transmitter 1 status (Main ON=1)
+    unit: DISCRETE
+    nominal_value: 0
+    noise_floor: 0
+    data_source: REAL
+  PLD_TX-2_STS:
+    description: Payload transmitter 2 status (Redt ON=1)
+    unit: DISCRETE
+    nominal_value: 0
+    noise_floor: 0
+    data_source: REAL
+  XBS_M_TS013_TMP:
+    description: Main X-Band data modulator temperature
+    unit: degC
+    nominal_value: 25.0
+    noise_floor: 0.1
+    data_source: REAL (name) / INFERRED (values)
+  XBS_R_TS014_TMP:
+    description: Redundant X-Band data modulator temperature
+    unit: degC
+    nominal_value: 22.0
+    noise_floor: 0.1
+    data_source: REAL (name) / INFERRED (values)
+  XPA_SSPA_M_TS017_TMP:
+    description: Main SSPA temperature
+    unit: degC
+    nominal_value: 30.0
+    noise_floor: 0.15
+    data_source: REAL (name) / INFERRED (values)
+  XPA_SSPA_R_TS018_TMP:
+    description: Redundant SSPA temperature
+    unit: degC
+    nominal_value: 28.0
+    noise_floor: 0.15
+    data_source: REAL (name) / INFERRED (values)
+absolute_limits:
+  XBS_M_TS013_TMP:
+    hard_low: -20
+    hard_high: 65
+    warning_low: 0
+    warning_high: 55
+    data_source: INFERRED
+  XBS_R_TS014_TMP:
+    hard_low: -20
+    hard_high: 65
+    warning_low: 0
+    warning_high: 55
+    data_source: INFERRED
+  XPA_SSPA_M_TS017_TMP:
+    hard_low: -15
+    hard_high: 75
+    warning_low: 5
+    warning_high: 65
+    data_source: INFERRED
+  XPA_SSPA_R_TS018_TMP:
+    hard_low: -15
+    hard_high: 75
+    warning_low: 5
+    warning_high: 65
+    data_source: INFERRED
+command_effects:
+  XBS-1_R_OFF:
+    must_change:
+      PLD_TX-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      PLD_TX-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XBS_R_PRESEL_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XBS_M_PRESEL_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+    description: Switch OFF Redundant X-Band data transmitter
+    effect_window_sec: 3
+    data_source: REAL (from xband-off.tst)
+  XBS-1_M_OFF:
+    must_change:
+      PLD_TX-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      PLD_TX-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XBS_R_PRESEL_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XBS_M_PRESEL_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+    description: Switch OFF Main X-Band data transmitter
+    effect_window_sec: 3
+    data_source: REAL (from xband-off.tst)
+  XBS-1_R_DESEL:
+    must_change:
+      XBS_R_PRESEL_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XBS_M_PRESEL_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      PLD_TX-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+    description: Deselect Redundant modulator
+    effect_window_sec: 3
+    data_source: REAL (from xband-off.tst)
+  XBS-1_M_DESEL:
+    must_change:
+      XBS_R_PRESEL_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XBS_M_PRESEL_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      PLD_TX-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+    description: Deselect Main modulator
+    effect_window_sec: 3
+    data_source: REAL (from xband-off.tst)
+  SSPA_R_DC-DC-1_OFF:
+    must_change:
+      PLD_TX-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+    description: Power OFF Redundant SSPA DC-DC converter 1
+    effect_window_sec: 3
+    data_source: REAL (from xband-off.tst)
+  SSPA_R_DC-DC-2_OFF:
+    must_change:
+      PLD_TX-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+    description: 'X-Band command: SSPA_R_DC-DC-2_OFF'
+    effect_window_sec: 3
+    data_source: REAL (from xband-off.tst)
+  SSPA_R_DC-DC-3_OFF:
+    must_change:
+      PLD_TX-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+    description: 'X-Band command: SSPA_R_DC-DC-3_OFF'
+    effect_window_sec: 3
+    data_source: REAL (from xband-off.tst)
+  SSPA_R_DC-DC-4_OFF:
+    must_change:
+      PLD_TX-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+    description: 'X-Band command: SSPA_R_DC-DC-4_OFF'
+    effect_window_sec: 3
+    data_source: REAL (from xband-off.tst)
+  SSPA_M_DC-DC-1_OFF:
+    must_change:
+      PLD_TX-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+    description: Power OFF Main SSPA DC-DC converter 1
+    effect_window_sec: 3
+    data_source: REAL (from xband-off.tst)
+  SSPA_M_DC-DC-2_OFF:
+    must_change:
+      PLD_TX-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+    description: 'X-Band command: SSPA_M_DC-DC-2_OFF'
+    effect_window_sec: 3
+    data_source: REAL (from xband-off.tst)
+  SSPA_M_DC-DC-3_OFF:
+    must_change:
+      PLD_TX-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+    description: 'X-Band command: SSPA_M_DC-DC-3_OFF'
+    effect_window_sec: 3
+    data_source: REAL (from xband-off.tst)
+  SSPA_M_DC-DC-4_OFF:
+    must_change:
+      PLD_TX-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+    description: 'X-Band command: SSPA_M_DC-DC-4_OFF'
+    effect_window_sec: 3
+    data_source: REAL (from xband-off.tst)
+  SSPA_R_RLY-1_DESEL:
+    must_change:
+      XPA-R_RLY-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+    description: 'X-Band command: SSPA_R_RLY-1_DESEL'
+    effect_window_sec: 3
+    data_source: REAL (from xband-off.tst)
+  SSPA_R_RLY-2_DESEL:
+    must_change:
+      XPA-R_RLY-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+    description: 'X-Band command: SSPA_R_RLY-2_DESEL'
+    effect_window_sec: 3
+    data_source: REAL (from xband-off.tst)
+  SSPA_R_RLY-3_DESEL:
+    must_change:
+      XPA-R_RLY-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+    description: 'X-Band command: SSPA_R_RLY-3_DESEL'
+    effect_window_sec: 3
+    data_source: REAL (from xband-off.tst)
+  SSPA_R_RLY-4_DESEL:
+    must_change:
+      XPA-R_RLY-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+    description: 'X-Band command: SSPA_R_RLY-4_DESEL'
+    effect_window_sec: 3
+    data_source: REAL (from xband-off.tst)
+  SSPA_M_RLY-1_DESEL:
+    must_change:
+      XPA-R_RLY-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+    description: 'X-Band command: SSPA_M_RLY-1_DESEL'
+    effect_window_sec: 3
+    data_source: REAL (from xband-off.tst)
+  SSPA_M_RLY-2_DESEL:
+    must_change:
+      XPA-R_RLY-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+    description: 'X-Band command: SSPA_M_RLY-2_DESEL'
+    effect_window_sec: 3
+    data_source: REAL (from xband-off.tst)
+  SSPA_M_RLY-3_DESEL:
+    must_change:
+      XPA-R_RLY-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+    description: 'X-Band command: SSPA_M_RLY-3_DESEL'
+    effect_window_sec: 3
+    data_source: REAL (from xband-off.tst)
+  SSPA_M_RLY-4_DESEL:
+    must_change:
+      XPA-R_RLY-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+    description: 'X-Band command: SSPA_M_RLY-4_DESEL'
+    effect_window_sec: 3
+    data_source: REAL (from xband-off.tst)
+  XSW-2_POS-1_SEL:
+    must_change:
+      XSW-02_SW_POS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+    description: Select antenna switch position 1 (Main path)
+    effect_window_sec: 3
+    data_source: REAL (from xband-m-on-v1.tst)
+  SSPA_M_RLY-1_SEL:
+    must_change:
+      XPA-R_RLY-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+    description: Select Main SSPA relay 1
+    effect_window_sec: 3
+    data_source: REAL (from xband-m-on-v1.tst)
+  SSPA_M_RLY-2_SEL:
+    must_change:
+      XPA-R_RLY-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+    description: Select Main SSPA relay 2
+    effect_window_sec: 3
+    data_source: REAL (from xband-m-on-v1.tst)
+  SSPA_M_RLY-3_SEL:
+    must_change:
+      XPA-R_RLY-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+    description: Select Main SSPA relay 3
+    effect_window_sec: 3
+    data_source: REAL (from xband-m-on-v1.tst)
+  SSPA_M_RLY-4_SEL:
+    must_change:
+      XPA-R_RLY-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+    description: Select Main SSPA relay 4
+    effect_window_sec: 3
+    data_source: REAL (from xband-m-on-v1.tst)
+  SSPA_M_DC-DC-1_ON:
+    must_change:
+      XPA-M_DCDC-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XBS_M_PRESEL_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+    description: Power ON Main SSPA DC-DC converter 1
+    effect_window_sec: 3
+    data_source: REAL (from xband-m-on-v1.tst)
+    may_change:
+      XPA_SSPA_M_TS017_TMP:
+        direction: increase
+        max_magnitude: 10.0
+  SSPA_M_DC-DC-2_ON:
+    must_change:
+      XPA-M_DCDC-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XBS_M_PRESEL_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+    description: Power ON Main SSPA DC-DC converter 2
+    effect_window_sec: 3
+    data_source: REAL (from xband-m-on-v1.tst)
+    may_change:
+      XPA_SSPA_M_TS017_TMP:
+        direction: increase
+        max_magnitude: 10.0
+  SSPA_M_DC-DC-3_ON:
+    must_change:
+      XPA-M_DCDC-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XBS_M_PRESEL_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+    description: Power ON Main SSPA DC-DC converter 3
+    effect_window_sec: 3
+    data_source: REAL (from xband-m-on-v1.tst)
+    may_change:
+      XPA_SSPA_M_TS017_TMP:
+        direction: increase
+        max_magnitude: 10.0
+  SSPA_M_DC-DC-4_ON:
+    must_change:
+      XPA-M_DCDC-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XBS_R_PRESEL_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XBS_M_PRESEL_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+    description: Power ON Main SSPA DC-DC converter 4
+    effect_window_sec: 3
+    data_source: REAL (from xband-m-on-v1.tst)
+    may_change:
+      XPA_SSPA_M_TS017_TMP:
+        direction: increase
+        max_magnitude: 10.0
+  XBS-1_M_SEL_R_DESEL:
+    must_change:
+      XBS_R_PRESEL_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XBS_M_PRESEL_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      PLD_TX-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      PLD_TX-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+    description: Select Main modulator, deselect Redundant
+    effect_window_sec: 3
+    data_source: REAL (from xband-m-on-v1.tst)
+  XBS-1_M_ON:
+    must_change:
+      PLD_TX-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      PLD_TX-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+    description: Switch ON Main X-Band data transmitter
+    effect_window_sec: 3
+    data_source: REAL (from xband-m-on-v1.tst)
+    may_change:
+      XBS_M_TS013_TMP:
+        direction: increase
+        max_magnitude: 8.0
+  XSW-2_POS-2_SEL:
+    must_change:
+      XSW-02_SW_POS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+    description: Select antenna switch position 2 (Redundant path)
+    effect_window_sec: 3
+    data_source: REAL (from xband-r-on-v1.tst)
+  SSPA_R_RLY-1_SEL:
+    must_change:
+      XPA-M_RLY-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+    description: Select Redundant SSPA relay 1
+    effect_window_sec: 3
+    data_source: REAL (from xband-r-on-v1.tst)
+  SSPA_R_RLY-2_SEL:
+    must_change:
+      XPA-M_RLY-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+    description: Select Redundant SSPA relay 2
+    effect_window_sec: 3
+    data_source: REAL (from xband-r-on-v1.tst)
+  SSPA_R_RLY-3_SEL:
+    must_change:
+      XPA-M_RLY-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+    description: Select Redundant SSPA relay 3
+    effect_window_sec: 3
+    data_source: REAL (from xband-r-on-v1.tst)
+  SSPA_R_RLY-4_SEL:
+    must_change:
+      XPA-M_RLY-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_RLY-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_RLY-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+    description: Select Redundant SSPA relay 4
+    effect_window_sec: 3
+    data_source: REAL (from xband-r-on-v1.tst)
+  SSPA_R_DC-DC-1_ON:
+    must_change:
+      XPA-R_DCDC-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XBS_M_PRESEL_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+    description: Power ON Redundant SSPA DC-DC converter 1
+    effect_window_sec: 3
+    data_source: REAL (from xband-r-on-v1.tst)
+    may_change:
+      XPA_SSPA_R_TS018_TMP:
+        direction: increase
+        max_magnitude: 10.0
+  SSPA_R_DC-DC-2_ON:
+    must_change:
+      XPA-R_DCDC-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XBS_M_PRESEL_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+    description: Power ON Redundant SSPA DC-DC converter 2
+    effect_window_sec: 3
+    data_source: REAL (from xband-r-on-v1.tst)
+    may_change:
+      XPA_SSPA_R_TS018_TMP:
+        direction: increase
+        max_magnitude: 10.0
+  SSPA_R_DC-DC-3_ON:
+    must_change:
+      XPA-R_DCDC-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XBS_M_PRESEL_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+    description: Power ON Redundant SSPA DC-DC converter 3
+    effect_window_sec: 3
+    data_source: REAL (from xband-r-on-v1.tst)
+    may_change:
+      XPA_SSPA_R_TS018_TMP:
+        direction: increase
+        max_magnitude: 10.0
+  SSPA_R_DC-DC-4_ON:
+    must_change:
+      XPA-R_DCDC-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XBS_M_PRESEL_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XBS_R_PRESEL_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-M_DCDC-4_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XPA-R_DCDC-3_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+    description: Power ON Redundant SSPA DC-DC converter 4
+    effect_window_sec: 3
+    data_source: REAL (from xband-r-on-v1.tst)
+    may_change:
+      XPA_SSPA_R_TS018_TMP:
+        direction: increase
+        max_magnitude: 10.0
+  XBS-1_R_SEL_M_DESEL:
+    must_change:
+      XBS_M_PRESEL_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      XBS_R_PRESEL_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      PLD_TX-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      PLD_TX-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+    description: Select Redundant modulator, deselect Main
+    effect_window_sec: 3
+    data_source: REAL (from xband-r-on-v1.tst)
+  XBS-1_R_ON:
+    must_change:
+      PLD_TX-1_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+      PLD_TX-2_STS:
+        direction: toggle
+        min_magnitude: 1
+        max_magnitude: 1
+        min_delay_sec: 0.05
+        max_delay_sec: 1.0
+    description: Switch ON Redundant X-Band data transmitter
+    effect_window_sec: 3
+    data_source: REAL (from xband-r-on-v1.tst)
+    may_change:
+      XBS_R_TS014_TMP:
+        direction: increase
+        max_magnitude: 8.0
+correlations:
+  main_redt_mutex_relay:
+    description: Main and Redundant SSPA relays cannot both be selected simultaneously
+    check: not (XPA-M_RLY-1_STS == 1 and XPA-R_RLY-1_STS == 1)
+    severity: HIGH
+    data_source: REAL (from test scripts)
+  main_redt_mutex_dcdc:
+    description: Main and Redundant DC-DC converters should not both be ON
+    check: not (XPA-M_DCDC-1_STS == 1 and XPA-R_DCDC-1_STS == 1)
+    severity: HIGH
+    data_source: REAL (from test scripts)
+  tx_switch_consistency:
+    description: Only one payload TX can be ON at a time
+    check: not (PLD_TX-1_STS == 1 and PLD_TX-2_STS == 1)
+    severity: HIGH
+    data_source: REAL (from test scripts)
+  presel_consistency:
+    description: Only one modulator can be preselected
+    check: not (XBS_M_PRESEL_STS == 1 and XBS_R_PRESEL_STS == 1)
+    severity: HIGH
+    data_source: REAL (from test scripts)
+spontaneous_limits:
+  no_command_window_sec: 120
+  max_spontaneous_change:
+    XBS_M_TS013_TMP:
+      max_change: 5.0
+      window_sec: 300
+      severity: MEDIUM
+      data_source: INFERRED
+    XPA_SSPA_M_TS017_TMP:
+      max_change: 8.0
+      window_sec: 300
+      severity: MEDIUM
+      data_source: INFERRED
+    XPA-M_RLY-1_STS:
+      max_change: 0
+      window_sec: 120
+      severity: HIGH
+      data_source: INFERRED
+    PLD_TX-1_STS:
+      max_change: 0
+      window_sec: 120
+      severity: HIGH
+      data_source: INFERRED
